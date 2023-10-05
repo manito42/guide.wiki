@@ -1,2 +1,2 @@
-[어떤 서비스인가요?]()
+[어떤 서비스인가요?](https://github.com/manito42/guide/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 [멘토링 시작하기](https://github.com/manito42/guide/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
