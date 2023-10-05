@@ -4,3 +4,4 @@
 
 - [42 마니또 이용하기](https://github.com/manito42/guide/wiki/42-%EB%A7%88%EB%8B%88%EB%98%90-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
   - [멘토](https://github.com/manito42/guide/wiki/42-%EB%A7%88%EB%8B%88%EB%98%90-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0#%EB%A9%98%ED%86%A0)
+  - [멘티](https://github.com/manito42/guide/wiki/42-%EB%A7%88%EB%8B%88%EB%98%90-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0#%EB%A9%98%ED%8B%B0)
